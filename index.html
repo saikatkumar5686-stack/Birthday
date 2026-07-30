@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Nitisha</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#1b0033,#ff4fa0);color:#fff;overflow:hidden}
+.wrap{display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:20px}
+.card{max-width:700px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);padding:30px;border-radius:20px;box-shadow:0 0 25px rgba(255,255,255,.2)}
+h1{font-size:2.2rem;color:#ffd700}
+#type{border-right:3px solid #fff;white-space:pre-wrap;min-height:180px}
+.heart,.flower{position:fixed;top:-30px;animation:fall linear infinite}
+.heart{color:#ff6aa9}.flower{color:#ffd54f}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+footer{margin-top:20px;color:#ffe082;font-size:1.3rem}
+</style></head>
+<body>
+<script>
+for(let i=0;i<30;i++){
+ let e=document.createElement("div");
+ e.className=i%2?"heart":"flower";
+ e.innerHTML=i%2?"❤":"🌸";
+ e.style.left=Math.random()*100+"vw";
+ e.style.fontSize=(18+Math.random()*20)+"px";
+ e.style.animationDuration=(5+Math.random()*6)+"s";
+ document.body.appendChild(e);
+}
+</script>
+<div class="wrap"><div class="card">
+<h1>🎉 Happy Birthday Dear Nitisha 🎂</h1>
+<div id="type"></div>
+<footer>❤️ Best Wishes<br>Niloy ❤️</footer>
+</div></div>
+<script>
+const txt=`Many Many Happy Returns of the Day! 🎉
+
+May this special day bring endless happiness, love, laughter, and beautiful memories into your life. I sincerely hope every birthday of yours is filled with joy, good health, and countless blessings. Stay happy, stay blessed, and keep smiling forever.
+
+I'm sorry that I couldn't be there in person to give you a birthday gift today. But whenever we meet, your birthday treat is definitely waiting for you. So don't forget to claim it! 😊🎁`;
+let i=0,el=document.getElementById("type");
+(function t(){ if(i<txt.length){el.textContent+=txt[i++];setTimeout(t,35);} })();
+</script>
+</body></html>
